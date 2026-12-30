@@ -1,0 +1,512 @@
+[
+  {
+    "name": "로라스",
+    "image": "/character-images/char00_on.png",
+    "1차": "근딜",
+    "2차": "탱커"
+  },
+  {
+    "name": "휴톤",
+    "image": "/character-images/char01_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "루이스",
+    "image": "/character-images/char02_on.png",
+    "1차": "근딜",
+    "2차": null
+  },
+  {
+    "name": "타라",
+    "image": "/character-images/char03_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "트리비아",
+    "image": "/character-images/char04_on.png",
+    "1차": "원딜",
+    "2차": null
+  },
+  {
+    "name": "카인",
+    "image": "/character-images/char05_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "레나",
+    "image": "/character-images/char06_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "드렉슬러",
+    "image": "/character-images/char07_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "도일",
+    "image": "/character-images/char08_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "토마스",
+    "image": "/character-images/char09_on.png",
+    "1차": "서포터",
+    "2차": "서포터"
+  },
+  {
+    "name": "나이오비",
+    "image": "/character-images/char10_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "시바 포",
+    "image": "/character-images/char11_on.png",
+    "1차": "근딜",
+    "2차": null
+  },
+  {
+    "name": "웨슬리",
+    "image": "/character-images/char12_on.png",
+    "1차": "원딜",
+    "2차": "서포터"
+  },
+  {
+    "name": "스텔라",
+    "image": "/character-images/char13_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "앨리셔",
+    "image": "/character-images/char14_on.png",
+    "1차": "서포터",
+    "2차": "서포터"
+  },
+  {
+    "name": "클레어",
+    "image": "/character-images/char15_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "다이무스",
+    "image": "/character-images/char16_on.png",
+    "1차": "근딜",
+    "2차": "근딜"
+  },
+  {
+    "name": "이글",
+    "image": "/character-images/char17_on.png",
+    "1차": "탱커",
+    "2차": "근딜"
+  },
+  {
+    "name": "마를렌",
+    "image": "/character-images/char18_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "샬럿",
+    "image": "/character-images/char19_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "윌라드",
+    "image": "/character-images/char20_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "레이튼",
+    "image": "/character-images/char21_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "미쉘",
+    "image": "/character-images/char22_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "린",
+    "image": "/character-images/char23_on.png",
+    "1차": "탱커",
+    "2차": null
+  },
+  {
+    "name": "빅터",
+    "image": "/character-images/char24_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "카를로스",
+    "image": "/character-images/char25_on.png",
+    "1차": "근딜",
+    "2차": "근딜"
+  },
+  {
+    "name": "호타루",
+    "image": "/character-images/char26_on.png",
+    "1차": "근딜",
+    "2차": "근딜"
+  },
+  {
+    "name": "트릭시",
+    "image": "/character-images/char27_on.png",
+    "1차": "근딜",
+    "2차": null
+  },
+  {
+    "name": "히카르도",
+    "image": "/character-images/char28_on.png",
+    "1차": "근딜",
+    "2차": null
+  },
+  {
+    "name": "까미유",
+    "image": "/character-images/char29_on.png",
+    "1차": "서포터",
+    "2차": "원딜"
+  },
+  {
+    "name": "자네트",
+    "image": "/character-images/char30_on.png",
+    "1차": "근딜",
+    "2차": "근딜"
+  },
+  {
+    "name": "피터",
+    "image": "/character-images/char31_on.png",
+    "1차": "원딜",
+    "2차": "서포터"
+  },
+  {
+    "name": "아이작",
+    "image": "/character-images/char32_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "레베카",
+    "image": "/character-images/char33_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "엘리",
+    "image": "/character-images/char34_on.png",
+    "1차": "원딜",
+    "2차": null
+  },
+  {
+    "name": "마틴",
+    "image": "/character-images/char35_on.png",
+    "1차": "서포터",
+    "2차": "서포터"
+  },
+  {
+    "name": "브루스",
+    "image": "/character-images/char36_on.png",
+    "1차": "탱커",
+    "2차": null
+  },
+  {
+    "name": "미아",
+    "image": "/character-images/char37_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "드니스",
+    "image": "/character-images/char38_on.png",
+    "1차": "서포터",
+    "2차": null
+  },
+  {
+    "name": "제레온",
+    "image": "/character-images/char39_on.png",
+    "1차": "근딜",
+    "2차": "탱커"
+  },
+  {
+    "name": "루시",
+    "image": "/character-images/char40_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "티엔",
+    "image": "/character-images/char41_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "하랑",
+    "image": "/character-images/char42_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "J",
+    "image": "/character-images/char43_on.png",
+    "1차": "근딜",
+    "2차": null
+  },
+  {
+    "name": "벨져",
+    "image": "/character-images/char44_on.png",
+    "1차": "탱커",
+    "2차": "근딜"
+  },
+  {
+    "name": "리첼",
+    "image": "/character-images/char46_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "리사",
+    "image": "/character-images/char47_on.png",
+    "1차": "서포터",
+    "2차": "서포터"
+  },
+  {
+    "name": "릭",
+    "image": "/character-images/char48_on.png",
+    "1차": "서포터",
+    "2차": null
+  },
+  {
+    "name": "제키엘",
+    "image": "/character-images/char49_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "탄야",
+    "image": "/character-images/char50_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "캐럴",
+    "image": "/character-images/char51_on.png",
+    "1차": "원딜",
+    "2차": null
+  },
+  {
+    "name": "라이샌더",
+    "image": "/character-images/char52_on.png",
+    "1차": "근딜",
+    "2차": null
+  },
+  {
+    "name": "루드빅",
+    "image": "/character-images/char53_on.png",
+    "1차": "근딜",
+    "2차": null
+  },
+  {
+    "name": "멜빈",
+    "image": "/character-images/char54_on.png",
+    "1차": "원딜",
+    "2차": null
+  },
+  {
+    "name": "디아나",
+    "image": "/character-images/char55_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "클리브",
+    "image": "/character-images/char56_on.png",
+    "1차": "근딜",
+    "2차": null
+  },
+  {
+    "name": "헬레나",
+    "image": "/character-images/char57_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "에바",
+    "image": "/character-images/char58_on.png",
+    "1차": "탱커",
+    "2차": null
+  },
+  {
+    "name": "론",
+    "image": "/character-images/char60_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "레오노르",
+    "image": "/character-images/char61_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "시드니",
+    "image": "/character-images/char62_on.png",
+    "1차": "서포터",
+    "2차": "서포터"
+  },
+  {
+    "name": "테이",
+    "image": "/character-images/char63_on.png",
+    "1차": "근딜",
+    "2차": "근딜"
+  },
+  {
+    "name": "티모시",
+    "image": "/character-images/char64_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "엘프리데",
+    "image": "/character-images/char65_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "티샤",
+    "image": "/character-images/char66_on.png",
+    "1차": "서포터",
+    "2차": null
+  },
+  {
+    "name": "카로슈",
+    "image": "/character-images/char67_on.png",
+    "1차": "근딜",
+    "2차": "근딜"
+  },
+  {
+    "name": "라이언",
+    "image": "/character-images/char68_on.png",
+    "1차": "탱커",
+    "2차": null
+  },
+  {
+    "name": "파수꾼 A",
+    "image": "/character-images/char69_on.png",
+    "1차": "원딜",
+    "2차": null
+  },
+  {
+    "name": "에밀리",
+    "image": "/character-images/char70_on.png",
+    "1차": "원딜",
+    "2차": null
+  },
+  {
+    "name": "플로리안",
+    "image": "/character-images/char71_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "케니스",
+    "image": "/character-images/char72_on.png",
+    "1차": "근딜",
+    "2차": "근딜"
+  },
+  {
+    "name": "이사벨",
+    "image": "/character-images/char73_on.png",
+    "1차": "원딜",
+    "2차": null
+  },
+  {
+    "name": "헤나투",
+    "image": "/character-images/char74_on.png",
+    "1차": "서포터",
+    "2차": null
+  },
+  {
+    "name": "숙희",
+    "image": "/character-images/char75_on.png",
+    "1차": "탱커",
+    "2차": null
+  },
+  {
+    "name": "그레타",
+    "image": "/character-images/char76_on.png",
+    "1차": "근딜",
+    "2차": "탱커"
+  },
+  {
+    "name": "바스티안",
+    "image": "/character-images/char77_on.png",
+    "1차": "원딜",
+    "2차": null
+  },
+  {
+    "name": "재뉴어리",
+    "image": "/character-images/char78_on.png",
+    "1차": "서포터",
+    "2차": null
+  },
+  {
+    "name": "니콜라스",
+    "image": "/character-images/char79_on.png",
+    "1차": "탱커",
+    "2차": "탱커"
+  },
+  {
+    "name": "키아라",
+    "image": "/character-images/char80_on.png",
+    "1차": "근딜",
+    "2차": null
+  },
+  {
+    "name": "베로니카",
+    "image": "/character-images/char81_on.png",
+    "1차": "원딜",
+    "2차": "원딜"
+  },
+  {
+    "name": "주세페",
+    "image": "/character-images/char82_on.png",
+    "1차": "서포터",
+    "2차": null
+  },
+  {
+    "name": "루카",
+    "image": "/character-images/char83_on.png",
+    "1차": "근딜",
+    "2차": "근딜"
+  },
+  {
+    "name": "앤지 헌트",
+    "image": "/character-images/char84_on.png",
+    "1차": "원딜",
+    "2차": null
+  },
+  {
+    "name": "엔데카",
+    "image": "/character-images/char85_on.png",
+    "1차": "탱커",
+    "2차": null
+  },
+  {
+    "name": "오데트",
+    "image": "/character-images/char86_on.png",
+    "1차": "서포터",
+    "2차": null
+  }
+]

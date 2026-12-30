@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-30T02:25:14.000Z",
+  "title": "Design System: 예그린아 랜덤 매치",
+  "extensions": {
+    "motion": [
+      {"name": "entrance", "value": "cubic-bezier(.2,.75,.25,1) 650–760ms", "purpose": "Stage the major page regions into view once."},
+      {"name": "slot-settle", "value": "cubic-bezier(.16,.9,.3,1.15) 510–540ms", "purpose": "Give each sequentially locked character a quick, readable landing."},
+      {"name": "reel-cycle", "value": "95ms character tick; 520ms lock interval", "purpose": "Keep all unconfirmed slots moving until their turn."},
+      {"name": "reduced-motion", "value": "prefers-reduced-motion: reduce", "purpose": "Remove travel, repeated motion, and flashing while preserving state changes."}
+    ],
+    "breakpoints": [
+      {"name": "tablet", "value": "900px"},
+      {"name": "mobile", "value": "600px"},
+      {"name": "compact-mobile", "value": "360px"}
+    ]
+  },
+  "components": [
+    {
+      "name": "Draw Button",
+      "kind": "button",
+      "refersTo": "draw-button",
+      "description": "Starts or repeats the five-slot character draw.",
+      "html": "<button class=\"ds-draw\"><span>▥</span> 배정 시작 <b>→</b></button>",
+      "css": ".ds-draw{height:42px;padding:0 14px;border:1px solid #b3e8d9;border-radius:6px;background:#9ae4d1;color:#0b161f;font:800 11px system-ui;transition:transform 180ms,background 180ms}.ds-draw:hover{background:#b9f1e2;transform:translateY(-2px)}.ds-draw:focus-visible{outline:2px solid #edf3ef;outline-offset:3px}.ds-draw:active{transform:scale(.98)}.ds-draw:disabled{opacity:.62}"
+    },
+    {
+      "name": "Player Row",
+      "kind": "input",
+      "description": "Edits one nickname and role in the lineup.",
+      "html": "<label class=\"ds-player\"><span>01</span><input value=\"플레이어 1\"><select><option>전체 역할</option></select><i></i></label>",
+      "css": ".ds-player{display:grid;grid-template-columns:26px 1fr 110px 7px;align-items:center;gap:8px;padding:0 10px;min-height:43px;border:1px solid rgba(193,216,208,.13);border-radius:7px;background:#101f29;color:#edf3ef;font:650 12px system-ui}.ds-player input,.ds-player select{min-width:0;border:0;background:transparent;color:inherit;font:inherit}.ds-player:focus-within{border-color:#9ae4d1;background:#142a34}.ds-player input:focus-visible,.ds-player select:focus-visible{outline:2px solid #9ae4d1;outline-offset:2px}.ds-player i{width:6px;height:6px;border-radius:50%;background:#9ae4d1}"
+    },
+    {
+      "name": "Ban Chip",
+      "kind": "chip",
+      "description": "Shows an active ban and lets the user remove it.",
+      "html": "<button class=\"ds-ban\">로라스 <span>×</span></button>",
+      "css": ".ds-ban{display:inline-flex;gap:5px;align-items:center;padding:4px 7px;border:1px solid rgba(236,128,109,.25);border-radius:4px;background:rgba(236,128,109,.09);color:#ffc2b4;font:9px system-ui;cursor:pointer}.ds-ban:hover{background:rgba(236,128,109,.17)}.ds-ban:focus-visible{outline:2px solid #9ae4d1;outline-offset:2px}.ds-ban:active{transform:scale(.97)}"
+    },
+    {
+      "name": "Character Slot",
+      "kind": "card",
+      "description": "Presents player, result, role, and locked state in one panel.",
+      "html": "<article class=\"ds-slot\"><small>01 플레이어 1 · LOCKED</small><div class=\"ds-art\"></div><strong>로라스</strong><span>탱커</span></article>",
+      "css": ".ds-slot{padding:10px;border:1px solid rgba(154,228,209,.65);border-radius:8px;background:#18323a;color:#edf3ef;font:11px system-ui}.ds-slot small{display:block;color:#9ae4d1;font-weight:800;letter-spacing:.06em}.ds-art{height:150px;margin:7px 0;background:linear-gradient(180deg,transparent,rgba(154,228,209,.12))}.ds-slot strong{margin-right:8px;color:#f7f8ef}.ds-slot>span{color:#9aafb2;font-size:9px}"
+    },
+    {
+      "name": "Setup Panel",
+      "kind": "custom",
+      "description": "Groups player and ban controls under a clear section heading.",
+      "html": "<section class=\"ds-panel\"><small>라인업</small><h2>플레이어 설정</h2><slot></slot></section>",
+      "css": ".ds-panel{padding:20px 21px;border:1px solid #2a414a;border-radius:13px;background:#14242f;color:#edf3ef;font:12px/1.5 system-ui}.ds-panel small{color:#f0c472;font-size:9px;font-weight:750;letter-spacing:.15em}.ds-panel h2{margin:5px 0 15px;font-size:18px;letter-spacing:-.035em}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Arena Run of Show",
+    "overview": "The screen borrows the clear sequencing of an arena's run-of-show and match signage. It gives the group a working lineup desk first, then brings in stage energy when the character draw begins. Player names, roles, bans, and portraits stay readable while the reveal moves through its five lock-ins.\n\nThe interface uses a deep blue-green field, pale scoreboard text, amber ready states, and coral bans. Motion carries anticipation through one synchronized reel and five distinct lock-ins. Reduced-motion preferences remove the movement and flashes while preserving the sequence and result states.",
+    "keyCharacteristics": ["Arena-dark shell with calm, legible control surfaces.", "Match rows and numbered slots make the five-player sequence clear.", "Mint marks interaction and confirmed picks; amber marks ready or moving states; coral marks banned characters.", "Character portraits remain the most prominent result content."],
+    "rules": [],
+    "dos": ["Do keep nicknames and roles visible when the character result is revealed.", "Do preserve the shared start and one-by-one stop sequence.", "Do use mint for focus and confirmed character slots, amber for readiness, and coral for bans.", "Do honor prefers-reduced-motion while keeping result order clear."],
+    "donts": ["Don't hide the current ban list behind a separate settings route.", "Don't let slot motion obscure character names or role labels.", "Don't bring back the removed instruction sentence under the page title.", "Don't use decorative status codes without a user-facing meaning."]
+  }
+}
