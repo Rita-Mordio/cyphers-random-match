@@ -22,6 +22,7 @@ type Player = {
 
 const characters = charactersData as Character[]
 const roles: Role[] = ['탱커', '근딜', '원딜', '서포터']
+const publicAsset = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`
 const initialPlayers = (): Player[] =>
   Array.from({ length: 5 }, (_, index) => ({
     id: index,
@@ -313,7 +314,7 @@ function App() {
                     disabled={spinning}
                     onClick={() => toggleBan(character.name)}
                   >
-                    <span className="roster-portrait"><img src={character.image} alt="" loading="lazy" />{isBanned && <span className="ban-slash" />}</span>
+                    <span className="roster-portrait"><img src={publicAsset(character.image)} alt="" loading="lazy" />{isBanned && <span className="ban-slash" />}</span>
                     <span>{character.name}</span>
                   </button>
                 )
@@ -358,7 +359,7 @@ function App() {
                   <div className="reel-topline"><span className="reel-player-name"><i>{String(index + 1).padStart(2, '0')}</i><span className="reel-player-name-text">{player.name}</span><small>{player.role || '전체 역할'}</small></span><span className={`slot-state ${isLocked ? 'state-locked' : ''}`}>{isLocked ? 'LOCKED' : spinning ? 'ROLLING' : 'READY'}</span></div>
                   <div className="reel-art">
                     <div className="stage-beam" />
-                    {displayCharacter ? <img src={displayCharacter.image} alt={isLocked ? displayCharacter.name : ''} className="character-art" /> : <div className="idle-silhouette" aria-hidden="true"><span>{String(index + 1).padStart(2, '0')}</span><small>AWAITING PICK</small></div>}
+                    {displayCharacter ? <img src={publicAsset(displayCharacter.image)} alt={isLocked ? displayCharacter.name : ''} className="character-art" /> : <div className="idle-silhouette" aria-hidden="true"><span>{String(index + 1).padStart(2, '0')}</span><small>AWAITING PICK</small></div>}
                     {isLocked && <span className="lock-flare" aria-hidden="true" />}
                     {!isLocked && !spinning && <span className="idle-orbit" aria-hidden="true" />}
                   </div>
